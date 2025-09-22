@@ -1,0 +1,14 @@
+# Ignore the virtual environment folder
+venv/
+
+# Ignore the configuration file
+config.py
+
+# Ignore Python cache files
+__pycache__/
+
+# Ignore database files
+*.sqlite
+
+# Ignore any specific database files from a tutorial
+app.db
